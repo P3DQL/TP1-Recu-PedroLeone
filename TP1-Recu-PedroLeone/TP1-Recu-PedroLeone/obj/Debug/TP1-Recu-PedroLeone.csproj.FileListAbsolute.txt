@@ -1,0 +1,7 @@
+C:\Users\Administrator\source\repos\TP1-Recu-PedroLeone\TP1-Recu-PedroLeone\bin\Debug\TP1-Recu-PedroLeone.exe.config
+C:\Users\Administrator\source\repos\TP1-Recu-PedroLeone\TP1-Recu-PedroLeone\bin\Debug\TP1-Recu-PedroLeone.exe
+C:\Users\Administrator\source\repos\TP1-Recu-PedroLeone\TP1-Recu-PedroLeone\bin\Debug\TP1-Recu-PedroLeone.pdb
+C:\Users\Administrator\source\repos\TP1-Recu-PedroLeone\TP1-Recu-PedroLeone\obj\Debug\TP1-Recu-PedroLeone.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\TP1-Recu-PedroLeone\TP1-Recu-PedroLeone\obj\Debug\TP1-Recu-PedroLeone.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\TP1-Recu-PedroLeone\TP1-Recu-PedroLeone\obj\Debug\TP1-Recu-PedroLeone.exe
+C:\Users\Administrator\source\repos\TP1-Recu-PedroLeone\TP1-Recu-PedroLeone\obj\Debug\TP1-Recu-PedroLeone.pdb
