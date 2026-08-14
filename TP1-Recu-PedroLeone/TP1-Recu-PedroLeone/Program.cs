@@ -1,6 +1,6 @@
 ﻿
 /*Realizar un programa que represente una simulación de burbujas ascendiendo en la consola,
- utilizando el símbolo "o" para cada burbuja.
+ utilizando el símbolo "O" para cada burbuja.
  El programa debe cumplir con las siguientes condiciones:
     Definir una clase Configuracion que almacene los parámetros de la simulación,
     como la cantidad de filas, columnas, velocidad base del ascenso y cantidad
@@ -41,7 +41,7 @@ class Configuracion
         Filas = 20;
         Columnas = 40;
         VelocidadBase = 50;
-        MaxBurbujas = 630;
+        MaxBurbujas = 30;
 
         Console.SetWindowSize(Columnas + 1, Filas + 1);
         Console.SetBufferSize(Columnas + 1, Filas + 1);
@@ -104,7 +104,7 @@ class Program
         while (true)
         {
             // Crear una burbuja nueva de forma aleatoria
-            if (burbujas.Count < config.MaxBurbujas && r.Next(100) < 25)
+            if (burbujas.Count < config.MaxBurbujas && r.Next(50) < 25)
             {
                 int columna = r.Next(config.Columnas);
                 int fila = config.Filas - 1;
