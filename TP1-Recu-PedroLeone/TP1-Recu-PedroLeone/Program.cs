@@ -101,7 +101,7 @@ class Program
 
         while (true)
         {
-            // Crear una burbuja nueva de forma aleatoria
+
             if (burbujas.Count < config.MaxBurbujas && r.Next(50) < 25)
             {
                 int columna = r.Next(config.Columnas);
