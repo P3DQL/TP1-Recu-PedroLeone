@@ -43,8 +43,6 @@ class Configuracion
         VelocidadBase = 50;
         MaxBurbujas = 30;
 
-        Console.SetWindowSize(Columnas + 1, Filas + 1);
-        Console.SetBufferSize(Columnas + 1, Filas + 1);
     }
 }
 
