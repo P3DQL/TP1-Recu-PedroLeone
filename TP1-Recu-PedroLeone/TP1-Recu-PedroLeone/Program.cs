@@ -39,9 +39,9 @@ class Configuracion
     public Configuracion()
     {
         Filas = 20;
-        Columnas = 40;
-        VelocidadBase = 50;
-        MaxBurbujas = 30;
+        Columnas = 30;
+        VelocidadBase = 70;
+        MaxBurbujas = 60;
 
     }
 }
